@@ -1,4 +1,4 @@
-# yardstick-team
+# Yardstick
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,158 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-yardstick-team is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://yardstick.team/
+Yardstick provides an applicant tracking system (ATS) that helps hiring teams create structured interview plans, scorecards, and automated briefings. It supports role‑specific interview templates, reminder notifications, and integrates scheduling links, aiming to streamline hiring workflows for both humans and recruiting agents.
+
+**Areas:** ATS · Recruiting · HRTech · SaaS · Hiring
+
+## Yardstick on APIs.io
+
+Everything profiled for Yardstick is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/yardstick-team/](https://apis.io/providers/yardstick-team/)** — or go straight to one of the APIs or properties below.
+
+### APIs (25)
+
+- [Yardstick Agency Collaboration API](https://apis.io/apis/yardstick-team/yardstick-team-agency-collaboration-api/) — The Agency Collaboration API from Yardstick — 15 operation(s) for agency collaboration.
+- [Yardstick Applications API](https://apis.io/apis/yardstick-team/yardstick-team-applications-api/) — Canonical person + Job attachment and application write surface. Use POST /v1/applications when a user asks to create or add a candidate for a job; status…
+- [Yardstick Audit API](https://apis.io/apis/yardstick-team/yardstick-team-audit-api/) — Audit log of API-driven mutations.
+- [Yardstick Auth API](https://apis.io/apis/yardstick-team/yardstick-team-auth-api/) — Token introspection.
+- [Yardstick Automation Rules API](https://apis.io/apis/yardstick-team/yardstick-team-automation-rules-api/) — The Automation Rules API from Yardstick — 9 operation(s) for automation rules.
+- [Yardstick Communications API](https://apis.io/apis/yardstick-team/yardstick-team-communications-api/) — Read-only candidate email draft list, detail, preview, history, and provenance.
+- [Yardstick Conversations API](https://apis.io/apis/yardstick-team/yardstick-team-conversations-api/) — Inbox reads and actions follow the key holder’s current conversation access.
+- [Yardstick Departments API](https://apis.io/apis/yardstick-team/yardstick-team-departments-api/) — Canonical Department resources, members, and invitation views.
+- [Yardstick Events API](https://apis.io/apis/yardstick-team/yardstick-team-events-api/) — Customer-facing event log.
+- [Yardstick Interview Evaluation API](https://apis.io/apis/yardstick-team/yardstick-team-interview-evaluation-api/) — Interview session lifecycle (start/complete), scorecard submission, decision brief read/regenerate, and final-recommendation recording. Routes enforce…
+- [Yardstick Interview Plan Builder API](https://apis.io/apis/yardstick-team/yardstick-team-interview-plan-builder-api/) — Staged interview-plan draft actions, including non-mutating not-ready and approval-preview responses.
+- [Yardstick Interview Plans API](https://apis.io/apis/yardstick-team/yardstick-team-interview-plans-api/) — Read-only interview plan resources with redacted round structure.
+- [Yardstick Job Postings API](https://apis.io/apis/yardstick-team/yardstick-team-job-postings-api/) — Job posting drafts, publish, and archive. Publish and archive use a preview→bind approval flow.
+- [Yardstick Jobs API](https://apis.io/apis/yardstick-team/yardstick-team-jobs-api/) — Internal hiring containers. Jobs are distinct from candidate-facing Job Postings and their publish/archive approval flows.
+- [Yardstick Notifications API](https://apis.io/apis/yardstick-team/yardstick-team-notifications-api/) — Personal channels and organization defaults for internal messages.
+- [Yardstick Offers API](https://apis.io/apis/yardstick-team/yardstick-team-offers-api/) — Recruiter offer workflows, explicit confirmations, status and company copies.
+- [Yardstick Opportunities API](https://apis.io/apis/yardstick-team/yardstick-team-opportunities-api/) — Read-only enriched candidate/interview-cycle work views over applications, with next-action and dashboard deep-link helpers.
+- [Yardstick Other API](https://apis.io/apis/yardstick-team/yardstick-team-other-api/) — The Other API from Yardstick — 68 operation(s) for other.
+- [Yardstick Partner Collaboration API](https://apis.io/apis/yardstick-team/yardstick-team-partner-collaboration-api/) — The Partner Collaboration API from Yardstick — 12 operation(s) for partner collaboration.
+- [Yardstick People API](https://apis.io/apis/yardstick-team/yardstick-team-people-api/) — People are stable identity records for applicants, leads, or contacts. Browser-safe publishable keys may only create people for intake; listing, retrieval,…
+- [Yardstick Reporting API](https://apis.io/apis/yardstick-team/yardstick-team-reporting-api/) — Bounded reporting search over canonical V1 recruiting reporting families. Mode comes from the API token; requests must supply explicit windows.
+- [Yardstick Roles API](https://apis.io/apis/yardstick-team/yardstick-team-roles-api/) — Role assignments and the v1 system role catalog.
+- [Yardstick Scheduling API](https://apis.io/apis/yardstick-team/yardstick-team-scheduling-api/) — Interview session scheduling readiness and provider-agnostic link generation. Blocked sessions return structured setup or plan-lineage `blocker_code` values…
+- [Yardstick Slack API](https://apis.io/apis/yardstick-team/yardstick-team-slack-api/) — Organization Slack connection status.
+- [Yardstick Tasks API](https://apis.io/apis/yardstick-team/yardstick-team-tasks-api/) — User-scoped task queue and deep-link resolution. The list endpoint returns the authenticated token principal's open and completed tasks; the deep-link…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Yardstick Agentic Access](https://apis.io/agentic-access/yardstick-team/yardstick-team-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [ApplicationStatusTransitionResponse](https://apis.io/schemas/yardstick-team/yardstick-team-application-status-transition-response/)
+- [AutomationRule](https://apis.io/schemas/yardstick-team/yardstick-team-automation-rule/)
+- [AutomationRuleBulkResult](https://apis.io/schemas/yardstick-team/yardstick-team-automation-rule-bulk-result/)
+- [EmailSenderSettings](https://apis.io/schemas/yardstick-team/yardstick-team-email-sender-settings/)
+- [StagedBuilderActionResponse](https://apis.io/schemas/yardstick-team/yardstick-team-staged-builder-action-response/)
+- [StatusEmailApprovalPocPreview](https://apis.io/schemas/yardstick-team/yardstick-team-status-email-approval-poc-preview/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Yardstick Team Context](https://apis.io/jsonld/yardstick-team/yardstick-team-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Yardstick API Rules](https://apis.io/rules/yardstick-team/yardstick-team-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Yardstick Authentication](https://apis.io/security/yardstick-team/yardstick-team-authentication/)
+- [Yardstick Domain Security](https://apis.io/security/yardstick-team/yardstick-team-domain-security/)
+- [Yardstick Trust Center](https://apis.io/security/yardstick-team/yardstick-team-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Yardstick Plans Pricing](https://apis.io/plans/yardstick-team/yardstick-team-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://yardstick.team/)
+- [Documentation](https://yardstick.team/how-it-works)
+- [Getting started](https://yardstick.team/what-is-yardstick)
+- [API reference](https://portal.yardstick.team/llms.txt)
+- [Pricing](https://yardstick.team/pricing)
+- [Sign up](https://yardstick.team/signup?utm_source=yardstick.team&utm_medium=site&utm_content=%2F&utm_campaign=nav-menu)
+- [Support](https://yardstick.team/support)
+- [Blog](https://yardstick.team/blog)
+- [Security](https://yardstick.team/security)
+- [Compliance](https://yardstick.team/security)
+- [Terms of service](https://yardstick.team/terms)
+- [Privacy policy](https://yardstick.team/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 66.4** — strong · rubric 0.27.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 65.0 |
+| Contract quality | 59.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 10.5 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 88.9 |
+
+**Agent readiness 60.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | yes |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 29.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/yardstick-team/](https://apis.io/providers/yardstick-team/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Yardstick: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/yardstick-team/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
